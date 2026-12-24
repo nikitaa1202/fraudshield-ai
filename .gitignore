@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+ml/data/*.csv
+ml/models/*.joblib
+*.db
+.env
+node_modules/
+dist/
