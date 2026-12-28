@@ -97,3 +97,5 @@ def update_alert(alert_id: int, update: StatusUpdate) -> dict:
     if not set_alert_status(alert_id, update.status.value):
         raise HTTPException(404, "No alert with that id.")
     return {"id": alert_id, "status": update.status.value}
+from app.explain_route import router
+app.include_router(router)
