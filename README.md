@@ -15,7 +15,10 @@ Status: Week 1 (setup and data exploration).
 Open http://127.0.0.1:8000/docs
 
 ## Explore the data
-Download PaySim from https://www.kaggle.com/datasets/ealaxi/paysim1,
-rename the CSV to paysim.csv, put it in ml/data/, then:
+## Explore the data
+Download the Sparkov credit card transaction dataset and place
+fraudTrain.csv inside the ml/data/ directory.
+
+Then run:
 
     .venv\Scripts\python ml\src\explore.py
