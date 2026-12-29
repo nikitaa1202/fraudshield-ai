@@ -15,7 +15,6 @@ Status: Week 1 (setup and data exploration).
 Open http://127.0.0.1:8000/docs
 
 ## Explore the data
-## Explore the data
 Download the Sparkov credit card transaction dataset and place
 fraudTrain.csv inside the ml/data/ directory.
 
